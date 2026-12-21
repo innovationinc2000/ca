@@ -1,4 +1,110 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Quality Engineering Lead,Full-time,"PROFILE
+Educational background and experience
+Degree in Computer Science, Software Engineering, Information Systems or a comparable discipline, or equivalent professional experience.
+At least 5 years of experience in software quality engineering, test automation, software development, business analysis or a comparable software-delivery role.
+Demonstrated hands-on experience designing and maintaining automated tests for web applications, APIs and integrations.
+Experience working directly with software developers in Agile product or delivery teams.
+Experience analyzing requirements and translating them into clear, testable behaviour and acceptance criteria.
+Professional fluency in English.
+Technical knowledge
+Modern test automation frameworks such as Playwright, Cypress, Selenium or equivalent.
+API testing for REST and/or GraphQL services; integration testing and test-data management.
+Application architecture, service interactions, data flows and integration patterns.
+SQL and relational databases; Git and collaborative development workflows.
+CI/CD pipelines such as Azure DevOps or GitHub Actions.
+Programming or scripting in TypeScript/JavaScript, C, Python, Java or a comparable language.
+Cloud-based applications, preferably Microsoft Azure; knowledge of observability, performance, resilience or security testing is advantageous.
+REQUIRED SKILLS
+Exceptional analytical and problem-solving ability, with a natural tendency to question assumptions and investigate beyond the obvious happy path.
+Strong systems thinking and the ability to understand dependencies among applications, integrations, data, users and business processes.
+Ability to identify gaps, inconsistencies, edge cases and failure scenarios in both business requirements and technical implementation approaches.
+Ability to move comfortably between business behaviour and technical implementation details.
+Structured, evidence-based judgement when evaluating quality, risk and release readiness.
+Constructive confidence to challenge assumptions and proposed solutions while maintaining effective working relationships.
+Clear communicator who works effectively with business stakeholders, software engineers and internationally distributed teams.
+Proven ability to work independently, prioritize effectively and take ownership of outcomes.
+Pragmatic delivery mindset, balancing thoroughness, risk, speed and business value.",Associate,"Mississauga, ON, Canada",Information Technology,2026-12-21,,"PRIMARY RESPONSIBILITIES
+The Quality Engineering Lead ensures that software solutions are well understood, thoughtfully designed, thoroughly tested and reliable in operation. The role combines quality engineering, test automation and analytical product delivery. It applies strong systems thinking to identify gaps in requirements and implementation approaches, challenge assumptions, anticipate edge cases and failure modes, and help teams resolve risks before they reach production. For appropriately scoped features, the role may coordinate work from clarification through implementation and validation, contributing directly to simple changes where suitable and partnering with developers when deeper engineering or integration expertise is required.
+SPECIFIC RESPONSIBILITIES
+Quality strategy and test planning
+Own and continuously improve the quality and testing approach across the software portfolio.
+Define risk-based test strategies for features, integrations, releases and significant technical changes, including scope, environments, test data, coverage, entry and exit criteria.
+Provide an evidence-based assessment of release quality, residual risks and readiness for production.
+Ensure quality is addressed throughout discovery, design, development and operation, not only after implementation.
+Systems thinking and analytical quality
+Build a clear understanding of how applications, services, data, users, business processes and external integrations interact.
+Analyze requirements, solution designs and implementation approaches to identify gaps, hidden assumptions, dependencies and unintended consequences.
+Proactively identify edge cases, boundary conditions, failure modes, data-quality risks, permission issues and integration-error scenarios.
+Constructively challenge requirements and technical approaches when expected behaviour, exception handling or system interactions are insufficiently defined.
+Use defects, incidents and recurring support issues to identify systemic weaknesses and preventive improvements.
+Test automation and hands-on quality engineering
+Design, develop and maintain reliable automated tests across user interfaces, APIs, integrations and appropriate system boundaries.
+Build meaningful regression coverage and integrate automated quality checks into CI/CD pipelines.
+Perform exploratory, integration, regression and other risk-based testing where automation alone cannot provide sufficient confidence.
+Work with developers to improve testability, observability, reliability and code quality.
+Debug issues across application layers and collaborate with developers to determine root causes rather than only reproducing symptoms.
+Requirements and product delivery
+Work with stakeholders, business analysts and developers to clarify business needs and expected system behaviour.
+Translate smaller business needs into clear, testable features, user stories, business rules and acceptance criteria.
+For appropriately scoped features, coordinate clarification, implementation, validation and release.
+Validate that delivered functionality solves the intended business problem and behaves correctly across normal, exceptional and failure scenarios.
+Contribute to larger discovery initiatives with system knowledge, quality risks, testability considerations and edge-case analysis.
+Technical contribution and quality leadership
+Develop scripts, test utilities, data-validation tools, mocks and other technical assets that improve quality and delivery efficiency.
+Where appropriate, implement straightforward features, fixes, configuration changes or internal tools; involve software engineers for architectural, security-sensitive or complex integration work.
+Establish pragmatic testing standards and promote quality as a shared engineering responsibility.
+Mentor team members in test design, automation, structured analysis and root-cause thinking.
+Use AI-assisted engineering and analysis tools responsibly, with appropriate validation and human review.
+
+PROFILE
+Educational background and experience
+Degree in Computer Science, Software Engineering, Information Systems or a comparable discipline, or equivalent professional experience.
+At least 5 years of experience in software quality engineering, test automation, software development, business analysis or a comparable software-delivery role.
+Demonstrated hands-on experience designing and maintaining automated tests for web applications, APIs and integrations.
+Experience working directly with software developers in Agile product or delivery teams.
+Experience analyzing requirements and translating them into clear, testable behaviour and acceptance criteria.
+Professional fluency in English.
+Technical knowledge
+Modern test automation frameworks such as Playwright, Cypress, Selenium or equivalent.
+API testing for REST and/or GraphQL services; integration testing and test-data management.
+Application architecture, service interactions, data flows and integration patterns.
+SQL and relational databases; Git and collaborative development workflows.
+CI/CD pipelines such as Azure DevOps or GitHub Actions.
+Programming or scripting in TypeScript/JavaScript, C, Python, Java or a comparable language.
+Cloud-based applications, preferably Microsoft Azure; knowledge of observability, performance, resilience or security testing is advantageous.
+REQUIRED SKILLS
+Exceptional analytical and problem-solving ability, with a natural tendency to question assumptions and investigate beyond the obvious happy path.
+Strong systems thinking and the ability to understand dependencies among applications, integrations, data, users and business processes.
+Ability to identify gaps, inconsistencies, edge cases and failure scenarios in both business requirements and technical implementation approaches.
+Ability to move comfortably between business behaviour and technical implementation details.
+Structured, evidence-based judgement when evaluating quality, risk and release readiness.
+Constructive confidence to challenge assumptions and proposed solutions while maintaining effective working relationships.
+Clear communicator who works effectively with business stakeholders, software engineers and internationally distributed teams.
+Proven ability to work independently, prioritize effectively and take ownership of outcomes.
+Pragmatic delivery mindset, balancing thoroughness, risk, speed and business value.
+
+Compensation
+The expected salary for this position is 75,000 to 95,000 per year. This range represents the minimum and maximum base salary we reasonably expect to pay for this role. Actual compensation within the range will depend on skills, experience, and qualifications.
+Our Benefits
+We care about your total well-being and will support you with the following, subject to your location and role.
+Health:
+Medical, dental and vision insurance, life insurance, employee assistance programs.
+Wealth:
+In addition to base pay, we offer 401(k) with company match (immediate vesting upon enrollment).
+Happiness:
+Professional Growth:
+Online training courses, virtual and classroom development experiences, tuition reimbursement program
+Work-Life Balance:
+Paid-time off and family leave
+In compliance with applicable state and local pay transparency laws, we provide clear and equitable compensation information for all applicants.
+Position anticipated to close February 22, 2027.
+Additional information
+SGS is an Equal Opportunity Employer, and as such we recruit, hire, train, and promote persons in all job classifications without regard to race, color, religion, sex, national origin, disability, age, marital status, sexual orientation, gender identity or expression, genetics, status as a protected veteran, or any other characteristics protected by law.
+To perform this job successfully, an individual must be able to perform each essential duty satisfactorily with or without reasonable accommodations. The requirements listed above are representative of the knowledge, skills, and/or abilities required.
+This job description should not be construed as an exhaustive statement of duties, responsibilities or requirements, but a general description of the job. Nothing contained herein restricts the company’s rights to assign or reassign duties and responsibilities to this job at any time.
+If you are applying for a position within the United States and you have difficulty completing the on-line employment application because of a disability, please call 201-508-3149 for assistance and leave a message. You will receive a callback. Please note, this phone number is not for general employment information but is only for individuals who are experiencing difficulty applying for a position due to a disability.",https://jobs.smartrecruiters.com/SGS/744000168238959-quality-engineering-lead?oga=true,,SGS,,Consumer Goods,,,,,"SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services.
+Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We encourage new ideas. We welcome people who challenge the way we do things. And we will be 100% committed to helping you reach your full potential.",https://jobs.smartrecruiters.com/SGS/744000168238959-quality-engineering-lead,,
 Laboratory Technician - Summer Student,Contract,"Formation et expérience
 Un diplôme d’études secondaires (ou l’équivalent) est requis.
 Bonne coordination œil-main pour la manipulation des échantillons et de divers équipements.
@@ -3796,6 +3902,3 @@ Nos collègues travaillent chaque jour pour aider les Canadiens à Vivre bien, v
 Ce sont les membres de notre personnel qui donnent vie à cette raison d'être en apportant leur différence et en faisant la différence.",https://ca.linkedin.com/jobs/view/produce-manager-loa-at-loblaw-companies-limited-4503457935,2027-03-19,"CA$18.60
  -
  CA$23.25"
-"Pharmacist, Hourly Full Time Flexible Shifts",Full-time,Master's Degree,,"London, Ontario, Canada",Retail,2026-11-29,2027-03-19,"Join a locally owned and operated store to help deliver health, beauty and convenience services in your community, and keep the customer at the centre of everything you do. Why this role is important? Summary To manage the operations of the Pharmacy while on duty, including providing consultation to both customers and health care providers, practice to full scope in providing professional services, dispensing medication, and assisting in the maintenance of the dispensary. Duties & Responsibilities Pharmacy and Customer Service Acknowledge all customers approaching the Pharmacy Practice within federal/provincial, regulatory/legal requirements Ensure all privacy requirements are met, including customer confidentiality and consent management Provide counselling on prescriptions, over the counter/behind the counter products Practice to full extent of expanded scope with Professional Services, within your capability Be clearly identifiable to the public Ensure accuracy and appropriateness of all prescriptions dispensed Communicate with other health care professionals within the circle of care to provide customer care Maintain all records required in accordance with legislation, standards of practice, and policy Workflow And Inventory Management Control access to the dispensary with respect to inventory and patient confidentiality Review and maintain Workflow Queues on a daily basis Regular review of ‘will call’ bins, in accordance with established Standard Operating Procedures Review of stock to identify expired inventory Oversight of current stock levels and medication orders from wholesaler Ensure all requirements for documentation and control of substances under the Controlled Drugs and Substances Act and Regulations are met and reporting to Health Canada and regulatory bodies Operations Ensure entry/pickup workstations, counselling/waiting areas, and work islands reflect an appropriate image of the Pharmacy Involvement with financial reports as appropriate Read and action store communications on in-store web File incident reports when any customer or staff medication or privacy incidents occur Experience, Skills & Qualifications Independent thinking and decision making - makes decisions when dealing with issues or problems Plan, coordinate and delegate assignments and provide coaching to Pharmacy colleagues Proven ability to drive and build the business, lead by example and support enterprise programs Commitment to providing exceptional customer service Superior customer relations skills and a strong sense of professionalism Strong problem-solving skills including experience formulating and executing action plans Strong personal computing skills and knowledge of Pharmacy systems a definite asset Ensure all Health & Safety procedures are followed to provide a healthy and safe work environment Complete mandatory training and voluntary continuing education workshops, as needed J 2 WRTLJ 2 WRRXWhy work in a Shoppers Drug Mart store? Each store has an Associate-Owner, so you will work for a local business owner while having the support of a national brand. Benefit from a purchase discount program, flexible and varied schedules, competitive pay and online learning through Academy. Take ownership of your work and find more ways to care about your patients, co-workers, customers and community. Associate Owners in the Shoppers Drug Mart network recognize Canada's diversity as an opportunity to better serve their communities, and strive to reflect the nation’s evolving diversity in the products they sell, the people they hire, and the culture they create in their stores. Accommodation is available upon request for applicants and colleagues with disabilities. In addition, we believe that compliance with laws is about doing the right thing. Upholding the law is part of our Code of Conduct – it reinforces what our customers and stakeholders expect of us. Hiring Range / Échelle Salariale à L’embauche$48. 90 - $63. 25 / 48, 90$ - 63, 25$ (per hour / de l’heure)A candidate’s experience and knowledge as well as the geographical region in which the position is located may be factored into the pay a candidate receives for this position. This posting is for an existing vacancy. The Company uses artificial intelligence for the purpose of screening, assessing and/or selecting applicants for this position. / L’expérience et les connaissances d’un candidat ainsi que la région géographique dans laquelle le poste est situé peuvent être prises en compte dans la rémunération qu’un candidat reçoit pour ce poste. Cette offre d’emploi concerne un poste vacant existant. L’entreprise utilise l’intelligence artificielle dans le but de filtrer, d’évaluer et/ou de sélectionner les candidats à ce poste.ENFS PHARM ON.",http://www.shoppersdrugmart.ca/careers,https://ca.linkedin.com/company/shoppers-drug-mart,Shoppers Drug Mart,https://www.akamai.com/site/ko/images/logo/akamai-logo1.svg,Retail,,Public Company,http://www.shoppersdrugmart.ca,"Toronto, Ontario","Built on a foundation of professional expertise and personal service, Shoppers Drug Mart has been meeting Canadians' health care needs for 50 years. What was once a small pharmacy in Toronto has grown into an organization of over 1,200 stores from coast to coast, becoming an indelible part of the lives of Canadians, young and old. Yet despite our growth, we have never forgotten our origins. We have always remained true to our belief that the personal satisfaction of each and every customer is at the root of our success - and it can only be ensured by the commitment of people who realize that success is built one customer at a time.",https://ca.linkedin.com/jobs/view/pharmacist-hourly-full-time-flexible-shifts-at-shoppers-drug-mart-4503234058,2027-03-19,"CA$94,406.00
- -
- CA$142,069.00"

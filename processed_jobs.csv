@@ -57084,3 +57084,188 @@ Pour réussir dans ce poste, une personne doit être en mesure d’accomplir de 
 La présente description de poste ne doit pas être interprétée comme une liste exhaustive des tâches, responsabilités ou exigences, mais plutôt comme une description générale du poste. Rien dans ce document ne limite le droit de l’entreprise d’attribuer ou de réattribuer des tâches et responsabilités à ce poste en tout temps.
 Des mesures d’adaptation sont offertes, sur demande, aux candidats qualifiés à chaque étape du processus de recrutement.
 Veuillez noter que les candidats postulant à des offres d’emploi au Canada doivent être légalement autorisés à travailler au Canada.",employer_application_page,,"Période de stage : de mai à août 2027 Ce poste consiste à effectuer une grande variété d’essais et d’analyses sur des minerais de métaux communs et précieux, ainsi que sur des minéraux et matériaux industriels. Cette…"
+e8bcc0375d384b0d,posted,2026-12-21T22:00:01.355646,13087,https://canada.mimusjobs.com/job/quality-engineering-lead-c4850f7743fef82a/,Quality Engineering Lead,Full Time,"PROFILE
+Educational background and experience
+Degree in Computer Science, Software Engineering, Information Systems or a comparable discipline, or equivalent professional experience.
+At least 5 years of experience in software quality engineering, test automation, software development, business analysis or a comparable software-delivery role.
+Demonstrated hands-on experience designing and maintaining automated tests for web applications, APIs and integrations.
+Experience working directly with software developers in Agile product or delivery teams.
+Experience analyzing requirements and translating them into clear, testable behaviour and acceptance criteria.
+Professional fluency in English.
+Technical knowledge
+Modern test automation frameworks such as Playwright, Cypress, Selenium or equivalent.
+API testing for REST and/or GraphQL services; integration testing and test-data management.
+Application architecture, service interactions, data flows and integration patterns.
+SQL and relational databases; Git and collaborative development workflows.
+CI/CD pipelines such as Azure DevOps or GitHub Actions.
+Programming or scripting in TypeScript/JavaScript, C, Python, Java or a comparable language.
+Cloud-based applications, preferably Microsoft Azure; knowledge of observability, performance, resilience or security testing is advantageous.
+REQUIRED SKILLS
+Exceptional analytical and problem-solving ability, with a natural tendency to question assumptions and investigate beyond the obvious happy path.
+Strong systems thinking and the ability to understand dependencies among applications, integrations, data, users and business processes.
+Ability to identify gaps, inconsistencies, edge cases and failure scenarios in both business requirements and technical implementation approaches.
+Ability to move comfortably between business behaviour and technical implementation details.
+Structured, evidence-based judgement when evaluating quality, risk and release readiness.
+Constructive confidence to challenge assumptions and proposed solutions while maintaining effective working relationships.
+Clear communicator who works effectively with business stakeholders, software engineers and internationally distributed teams.
+Proven ability to work independently, prioritize effectively and take ownership of outcomes.
+Pragmatic delivery mindset, balancing thoroughness, risk, speed and business value.",Associate,"Mississauga, ON, Canada",Information Technology,2026-12-21,,"PRIMARY RESPONSIBILITIES
+The Quality Engineering Lead ensures that software solutions are well understood, thoughtfully designed, thoroughly tested and reliable in operation. The role combines quality engineering, test automation and analytical product delivery. It applies strong systems thinking to identify gaps in requirements and implementation approaches, challenge assumptions, anticipate edge cases and failure modes, and help teams resolve risks before they reach production. For appropriately scoped features, the role may coordinate work from clarification through implementation and validation, contributing directly to simple changes where suitable and partnering with developers when deeper engineering or integration expertise is required.
+SPECIFIC RESPONSIBILITIES
+Quality strategy and test planning
+Own and continuously improve the quality and testing approach across the software portfolio.
+Define risk-based test strategies for features, integrations, releases and significant technical changes, including scope, environments, test data, coverage, entry and exit criteria.
+Provide an evidence-based assessment of release quality, residual risks and readiness for production.
+Ensure quality is addressed throughout discovery, design, development and operation, not only after implementation.
+Systems thinking and analytical quality
+Build a clear understanding of how applications, services, data, users, business processes and external integrations interact.
+Analyze requirements, solution designs and implementation approaches to identify gaps, hidden assumptions, dependencies and unintended consequences.
+Proactively identify edge cases, boundary conditions, failure modes, data-quality risks, permission issues and integration-error scenarios.
+Constructively challenge requirements and technical approaches when expected behaviour, exception handling or system interactions are insufficiently defined.
+Use defects, incidents and recurring support issues to identify systemic weaknesses and preventive improvements.
+Test automation and hands-on quality engineering
+Design, develop and maintain reliable automated tests across user interfaces, APIs, integrations and appropriate system boundaries.
+Build meaningful regression coverage and integrate automated quality checks into CI/CD pipelines.
+Perform exploratory, integration, regression and other risk-based testing where automation alone cannot provide sufficient confidence.
+Work with developers to improve testability, observability, reliability and code quality.
+Debug issues across application layers and collaborate with developers to determine root causes rather than only reproducing symptoms.
+Requirements and product delivery
+Work with stakeholders, business analysts and developers to clarify business needs and expected system behaviour.
+Translate smaller business needs into clear, testable features, user stories, business rules and acceptance criteria.
+For appropriately scoped features, coordinate clarification, implementation, validation and release.
+Validate that delivered functionality solves the intended business problem and behaves correctly across normal, exceptional and failure scenarios.
+Contribute to larger discovery initiatives with system knowledge, quality risks, testability considerations and edge-case analysis.
+Technical contribution and quality leadership
+Develop scripts, test utilities, data-validation tools, mocks and other technical assets that improve quality and delivery efficiency.
+Where appropriate, implement straightforward features, fixes, configuration changes or internal tools; involve software engineers for architectural, security-sensitive or complex integration work.
+Establish pragmatic testing standards and promote quality as a shared engineering responsibility.
+Mentor team members in test design, automation, structured analysis and root-cause thinking.
+Use AI-assisted engineering and analysis tools responsibly, with appropriate validation and human review.
+
+PROFILE
+Educational background and experience
+Degree in Computer Science, Software Engineering, Information Systems or a comparable discipline, or equivalent professional experience.
+At least 5 years of experience in software quality engineering, test automation, software development, business analysis or a comparable software-delivery role.
+Demonstrated hands-on experience designing and maintaining automated tests for web applications, APIs and integrations.
+Experience working directly with software developers in Agile product or delivery teams.
+Experience analyzing requirements and translating them into clear, testable behaviour and acceptance criteria.
+Professional fluency in English.
+Technical knowledge
+Modern test automation frameworks such as Playwright, Cypress, Selenium or equivalent.
+API testing for REST and/or GraphQL services; integration testing and test-data management.
+Application architecture, service interactions, data flows and integration patterns.
+SQL and relational databases; Git and collaborative development workflows.
+CI/CD pipelines such as Azure DevOps or GitHub Actions.
+Programming or scripting in TypeScript/JavaScript, C, Python, Java or a comparable language.
+Cloud-based applications, preferably Microsoft Azure; knowledge of observability, performance, resilience or security testing is advantageous.
+REQUIRED SKILLS
+Exceptional analytical and problem-solving ability, with a natural tendency to question assumptions and investigate beyond the obvious happy path.
+Strong systems thinking and the ability to understand dependencies among applications, integrations, data, users and business processes.
+Ability to identify gaps, inconsistencies, edge cases and failure scenarios in both business requirements and technical implementation approaches.
+Ability to move comfortably between business behaviour and technical implementation details.
+Structured, evidence-based judgement when evaluating quality, risk and release readiness.
+Constructive confidence to challenge assumptions and proposed solutions while maintaining effective working relationships.
+Clear communicator who works effectively with business stakeholders, software engineers and internationally distributed teams.
+Proven ability to work independently, prioritize effectively and take ownership of outcomes.
+Pragmatic delivery mindset, balancing thoroughness, risk, speed and business value.
+
+Compensation
+The expected salary for this position is 75,000 to 95,000 per year. This range represents the minimum and maximum base salary we reasonably expect to pay for this role. Actual compensation within the range will depend on skills, experience, and qualifications.
+Our Benefits
+We care about your total well-being and will support you with the following, subject to your location and role.
+Health:
+Medical, dental and vision insurance, life insurance, employee assistance programs.
+Wealth:
+In addition to base pay, we offer 401(k) with company match (immediate vesting upon enrollment).
+Happiness:
+Professional Growth:
+Online training courses, virtual and classroom development experiences, tuition reimbursement program
+Work-Life Balance:
+Paid-time off and family leave
+In compliance with applicable state and local pay transparency laws, we provide clear and equitable compensation information for all applicants.
+Position anticipated to close February 22, 2027.
+Additional information
+SGS is an Equal Opportunity Employer, and as such we recruit, hire, train, and promote persons in all job classifications without regard to race, color, religion, sex, national origin, disability, age, marital status, sexual orientation, gender identity or expression, genetics, status as a protected veteran, or any other characteristics protected by law.
+To perform this job successfully, an individual must be able to perform each essential duty satisfactorily with or without reasonable accommodations. The requirements listed above are representative of the knowledge, skills, and/or abilities required.
+This job description should not be construed as an exhaustive statement of duties, responsibilities or requirements, but a general description of the job. Nothing contained herein restricts the company’s rights to assign or reassign duties and responsibilities to this job at any time.
+If you are applying for a position within the United States and you have difficulty completing the on-line employment application because of a disability, please call 201-508-3149 for assistance and leave a message. You will receive a callback. Please note, this phone number is not for general employment information but is only for individuals who are experiencing difficulty applying for a position due to a disability.",https://jobs.smartrecruiters.com/SGS/744000168238959-quality-engineering-lead?oga=true,,SGS,,Consumer Goods,,,,,"SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services.
+Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We encourage new ideas. We welcome people who challenge the way we do things. And we will be 100% committed to helping you reach your full potential.",https://jobs.smartrecruiters.com/SGS/744000168238959-quality-engineering-lead,,,Quality Engineering Lead,"PRIMARY RESPONSIBILITIES
+The Quality Engineering Lead ensures that software solutions are well understood, thoughtfully designed, thoroughly tested and reliable in operation. The role combines quality engineering, test automation and analytical product delivery. It applies strong systems thinking to identify gaps in requirements and implementation approaches, challenge assumptions, anticipate edge cases and failure modes, and help teams resolve risks before they reach production. For appropriately scoped features, the role may coordinate work from clarification through implementation and validation, contributing directly to simple changes where suitable and partnering with developers when deeper engineering or integration expertise is required.
+SPECIFIC RESPONSIBILITIES
+Quality strategy and test planning
+Own and continuously improve the quality and testing approach across the software portfolio.
+Define risk-based test strategies for features, integrations, releases and significant technical changes, including scope, environments, test data, coverage, entry and exit criteria.
+Provide an evidence-based assessment of release quality, residual risks and readiness for production.
+Ensure quality is addressed throughout discovery, design, development and operation, not only after implementation.
+Systems thinking and analytical quality
+Build a clear understanding of how applications, services, data, users, business processes and external integrations interact.
+Analyze requirements, solution designs and implementation approaches to identify gaps, hidden assumptions, dependencies and unintended consequences.
+Proactively identify edge cases, boundary conditions, failure modes, data-quality risks, permission issues and integration-error scenarios.
+Constructively challenge requirements and technical approaches when expected behaviour, exception handling or system interactions are insufficiently defined.
+Use defects, incidents and recurring support issues to identify systemic weaknesses and preventive improvements.
+Test automation and hands-on quality engineering
+Design, develop and maintain reliable automated tests across user interfaces, APIs, integrations and appropriate system boundaries.
+Build meaningful regression coverage and integrate automated quality checks into CI/CD pipelines.
+Perform exploratory, integration, regression and other risk-based testing where automation alone cannot provide sufficient confidence.
+Work with developers to improve testability, observability, reliability and code quality.
+Debug issues across application layers and collaborate with developers to determine root causes rather than only reproducing symptoms.
+Requirements and product delivery
+Work with stakeholders, business analysts and developers to clarify business needs and expected system behaviour.
+Translate smaller business needs into clear, testable features, user stories, business rules and acceptance criteria.
+For appropriately scoped features, coordinate clarification, implementation, validation and release.
+Validate that delivered functionality solves the intended business problem and behaves correctly across normal, exceptional and failure scenarios.
+Contribute to larger discovery initiatives with system knowledge, quality risks, testability considerations and edge-case analysis.
+Technical contribution and quality leadership
+Develop scripts, test utilities, data-validation tools, mocks and other technical assets that improve quality and delivery efficiency.
+Where appropriate, implement straightforward features, fixes, configuration changes or internal tools; involve software engineers for architectural, security-sensitive or complex integration work.
+Establish pragmatic testing standards and promote quality as a shared engineering responsibility.
+Mentor team members in test design, automation, structured analysis and root-cause thinking.
+Use AI-assisted engineering and analysis tools responsibly, with appropriate validation and human review.
+
+PROFILE
+Educational background and experience
+Degree in Computer Science, Software Engineering, Information Systems or a comparable discipline, or equivalent professional experience.
+At least 5 years of experience in software quality engineering, test automation, software development, business analysis or a comparable software-delivery role.
+Demonstrated hands-on experience designing and maintaining automated tests for web applications, APIs and integrations.
+Experience working directly with software developers in Agile product or delivery teams.
+Experience analyzing requirements and translating them into clear, testable behaviour and acceptance criteria.
+Professional fluency in English.
+Technical knowledge
+Modern test automation frameworks such as Playwright, Cypress, Selenium or equivalent.
+API testing for REST and/or GraphQL services; integration testing and test-data management.
+Application architecture, service interactions, data flows and integration patterns.
+SQL and relational databases; Git and collaborative development workflows.
+CI/CD pipelines such as Azure DevOps or GitHub Actions.
+Programming or scripting in TypeScript/JavaScript, C, Python, Java or a comparable language.
+Cloud-based applications, preferably Microsoft Azure; knowledge of observability, performance, resilience or security testing is advantageous.
+REQUIRED SKILLS
+Exceptional analytical and problem-solving ability, with a natural tendency to question assumptions and investigate beyond the obvious happy path.
+Strong systems thinking and the ability to understand dependencies among applications, integrations, data, users and business processes.
+Ability to identify gaps, inconsistencies, edge cases and failure scenarios in both business requirements and technical implementation approaches.
+Ability to move comfortably between business behaviour and technical implementation details.
+Structured, evidence-based judgement when evaluating quality, risk and release readiness.
+Constructive confidence to challenge assumptions and proposed solutions while maintaining effective working relationships.
+Clear communicator who works effectively with business stakeholders, software engineers and internationally distributed teams.
+Proven ability to work independently, prioritize effectively and take ownership of outcomes.
+Pragmatic delivery mindset, balancing thoroughness, risk, speed and business value.
+
+Compensation
+The expected salary for this position is 75,000 to 95,000 per year. This range represents the minimum and maximum base salary we reasonably expect to pay for this role. Actual compensation within the range will depend on skills, experience, and qualifications.
+Our Benefits
+We care about your total well-being and will support you with the following, subject to your location and role.
+Health:
+Medical, dental and vision insurance, life insurance, employee assistance programs.
+Wealth:
+In addition to base pay, we offer 401(k) with company match (immediate vesting upon enrollment).
+Happiness:
+Professional Growth:
+Online training courses, virtual and classroom development experiences, tuition reimbursement program
+Work-Life Balance:
+Paid-time off and family leave
+In compliance with applicable state and local pay transparency laws, we provide clear and equitable compensation information for all applicants.
+Position anticipated to close February 22, 2027.
+Additional information
+SGS is an Equal Opportunity Employer, and as such we recruit, hire, train, and promote persons in all job classifications without regard to race, color, religion, sex, national origin, disability, age, marital status, sexual orientation, gender identity or expression, genetics, status as a protected veteran, or any other characteristics protected by law.
+To perform this job successfully, an individual must be able to perform each essential duty satisfactorily with or without reasonable accommodations. The requirements listed above are representative of the knowledge, skills, and/or abilities required.
+This job description should not be construed as an exhaustive statement of duties, responsibilities or requirements, but a general description of the job. Nothing contained herein restricts the company’s rights to assign or reassign duties and responsibilities to this job at any time.
+If you are applying for a position within the United States and you have difficulty completing the on-line employment application because of a disability, please call 201-508-3149 for assistance and leave a message. You will receive a callback. Please note, this phone number is not for general employment information but is only for individuals who are experiencing difficulty applying for a position due to a disability.",employer_application_page,,"PRIMARY RESPONSIBILITIES The Quality Engineering Lead ensures that software solutions are well understood, thoughtfully designed, thoroughly tested and reliable in operation. The role combines quality engineering, test…"
